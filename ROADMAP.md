@@ -10,7 +10,7 @@
 ## Now: fill in and polish
 
 - [ ] Add 2 or 3 sample poems or excerpts
-- [ ] Add an author photo (`images/author.jpg`, square, at least 600px)
+- [x] Add an author portrait (`images/author.png`, the author's own ASCII-art self-portrait)
 - [ ] Finish the bio: background, what drew the author to poetry, influences
 - [ ] Add contact info: a public email or contact form, plus social links
 - [ ] Turn on GitHub Pages (Settings → Pages → deploy from `main` / root)
