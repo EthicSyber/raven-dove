@@ -1,0 +1,32 @@
+# Roadmap
+
+## Done
+
+- [x] Plan the site: a single-page showcase that sends readers to Amazon
+- [x] Draft the page copy from both book blurbs
+- [x] Build the single-page site with a hero, both books, sample poems, about and contact sections
+- [x] Make it work on phones
+
+## Now: fill in and polish
+
+- [ ] Add 2 or 3 sample poems or excerpts
+- [ ] Add an author photo (`images/author.jpg`, square, at least 600px)
+- [ ] Finish the bio: background, what drew the author to poetry, influences
+- [ ] Add contact info: a public email or contact form, plus social links
+- [ ] Turn on GitHub Pages (Settings → Pages → deploy from `main` / root)
+- [ ] Check how the link preview looks when shared (og:image, title)
+
+## Next: grow the audience
+
+- [ ] Add a favicon (a raven or dove silhouette)
+- [ ] Add reader reviews or endorsements as they come in
+- [ ] Add a mailing list signup (Buttondown, Mailchimp or similar) for news about future books
+- [ ] Add more retailers if the books are sold elsewhere (paperback, Barnes & Noble, Apple Books)
+- [ ] Add an Amazon Author Central page and a Goodreads author profile, and link them
+
+## Later: optional
+
+- [ ] Buy a custom domain such as christopheraaronmoore.com (about $12 a year) and point it at Pages
+- [ ] Add a page for each book, or a small blog for new poems and events
+- [ ] Add privacy-friendly analytics (for example GoatCounter or Plausible)
+- [ ] Add a section for Book 3 when it's announced
