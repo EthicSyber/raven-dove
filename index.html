@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Raven and the Dove · Poetry by Christopher Aaron Moore</title>
+  <meta name="description" content="The Raven and the Dove and The Raven and the Dove 2, poetry collections by Christopher Aaron Moore. Darkness and grace, judgment and hope.">
+  <meta property="og:title" content="The Raven and the Dove · Christopher Aaron Moore">
+  <meta property="og:description" content="Poetry of darkness and grace, judgment and hope.">
+  <meta property="og:image" content="https://ethicsyber.github.io/raven-dove/images/raven-and-dove-1.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0c0c0c;
+      --char: #1a1a1a;
+      --ash: #6b6b6b;
+      --mist: #d9d6d2;
+      --dove: #f4f2ef;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --display: "Cinzel", "Trajan Pro", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: var(--serif); font-size: 1.25rem; line-height: 1.65; color: var(--char); background: var(--dove); }
+    a { color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    nav { position: fixed; inset: 0 0 auto 0; z-index: 10; display: flex; justify-content: center; gap: 2rem; padding: 1rem; font-family: var(--display); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; background: rgba(244,242,239,.85); backdrop-filter: blur(6px); }
+    nav a { text-decoration: none; color: var(--char); }
+    nav a:hover { color: var(--ash); }
+
+    .hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 6rem 1.5rem 4rem;
+      background: linear-gradient(to bottom, var(--dove) 0%, var(--mist) 30%, #3a3a3a 62%, var(--ink) 80%); }
+    .hero .the { font-family: var(--display); letter-spacing: .4em; font-size: clamp(1rem, 2.5vw, 1.5rem); margin: 0; }
+    .hero h1 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1; }
+    .hero h1 .raven { display: block; font-size: clamp(3.5rem, 13vw, 9rem); color: var(--ink); }
+    .hero h1 .and { display: block; font-size: clamp(.9rem, 2.2vw, 1.4rem); letter-spacing: .35em; color: var(--dove); margin: .6rem 0; }
+    .hero h1 .dove { display: block; font-size: clamp(3.5rem, 13vw, 9rem); color: var(--dove); }
+    .hero .byline { font-family: var(--display); letter-spacing: .35em; color: var(--mist); font-size: clamp(.75rem, 1.8vw, 1rem); margin-top: 2.5rem; text-transform: uppercase; }
+    .hero .tagline { font-style: italic; color: var(--mist); max-width: 34rem; margin: 1rem auto 2rem; }
+    .btn { display: inline-block; font-family: var(--display); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; padding: .9rem 1.6rem; border: 1px solid currentColor; transition: background .2s, color .2s; }
+    .hero .btn { color: var(--dove); margin: .3rem; }
+    .hero .btn:hover { background: var(--dove); color: var(--ink); }
+
+    section { padding: 6rem 1.5rem; }
+    .wrap { max-width: 64rem; margin: 0 auto; }
+    .eyebrow { font-family: var(--display); letter-spacing: .3em; font-size: .8rem; text-transform: uppercase; color: var(--ash); margin: 0 0 .5rem; }
+    h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 1.5rem; }
+
+    .book { display: grid; grid-template-columns: minmax(0, 20rem) 1fr; gap: 4rem; align-items: center; }
+    .book img { box-shadow: 0 25px 50px rgba(0,0,0,.35); }
+    .book-section.dark { background: var(--ink); color: var(--mist); }
+    .book-section.dark .eyebrow { color: #9a9a9a; }
+    .book-section.dark .btn { color: var(--dove); }
+    .book-section.dark .btn:hover { background: var(--dove); color: var(--ink); }
+    .book-section .btn:hover { background: var(--char); color: var(--dove); }
+    .book-section.flip .book { grid-template-columns: 1fr minmax(0, 20rem); }
+    .book-section.flip .cover { order: 2; }
+    .stars { letter-spacing: .15em; font-size: 1rem; color: var(--ash); margin: -.75rem 0 1.25rem; }
+
+    .poems { background: var(--mist); text-align: center; }
+    blockquote { font-style: italic; font-size: 1.5rem; max-width: 36rem; margin: 2rem auto; }
+    .placeholder { display: inline-block; border: 1px dashed var(--ash); padding: .75rem 1rem; color: var(--ash); font-style: normal; font-size: 1rem; }
+
+    .about .wrap { max-width: 44rem; text-align: center; }
+    .portrait { width: 12rem; height: 12rem; border-radius: 50%; margin: 0 auto 2rem; background: var(--mist); display: flex; align-items: center; justify-content: center; font-size: .9rem; color: var(--ash); border: 1px dashed var(--ash); }
+
+    footer { background: var(--ink); color: var(--mist); text-align: center; padding: 4rem 1.5rem; }
+    footer h2 { color: var(--dove); }
+    footer small { display: block; margin-top: 3rem; color: var(--ash); font-size: .85rem; }
+
+    @media (max-width: 720px) {
+      nav { gap: 1rem; font-size: .65rem; }
+      .book, .book-section.flip .book { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
+      .book img { max-width: 16rem; margin: 0 auto; }
+      .book-section.flip .cover { order: 0; }
+      section { padding: 4rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#book-1">Book I</a>
+    <a href="#book-2">Book II</a>
+    <a href="#about">Author</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <p class="the">The</p>
+    <h1><span class="raven">Raven</span><span class="and">and the</span><span class="dove">Dove</span></h1>
+    <p class="byline">Poetry by Christopher Aaron Moore</p>
+    <p class="tagline">Darkness and grace, judgment and hope. The human soul in a modern world.</p>
+    <div>
+      <a class="btn" href="#book-1">Book I</a>
+      <a class="btn" href="#book-2">Book II</a>
+    </div>
+  </header>
+
+  <section id="book-1" class="book-section">
+    <div class="wrap book">
+      <div class="cover"><img src="images/raven-and-dove-1.jpg" alt="Cover of The Raven and the Dove: a black raven flies above a white dove, on a background fading from light to black" width="800" height="1200" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">Book I</p>
+        <h2>The Raven and the Dove</h2>
+        <p class="stars">★★★★★ &nbsp;5.0 on Amazon</p>
+        <p>The poems in this book touch on a whole universe of diverse elements, expressing everything from the horror and haunting thoughts of the author's mind to the gracious hope of God in life. Some carry an echo of politicized feeling, some a trace of judgment and wrath.</p>
+        <p>Each poem looks at humanity and the modern world as if it were an artist's painting, inviting its own interpretation and emotion from the reader.</p>
+        <a class="btn" href="https://a.co/d/08yAKG07" target="_blank" rel="noopener">Buy on Amazon</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="book-2" class="book-section dark flip">
+    <div class="wrap book">
+      <div class="cover"><img src="images/raven-and-dove-2.jpg" alt="Cover of The Raven and the Dove 2: a raven and a dove on either side of an hourglass by the sea" width="800" height="1200" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">Book II</p>
+        <h2>The Raven and the Dove 2</h2>
+        <p>The journey continues. This second collection turns again to the complexities of the human experience in our contemporary world. The poems are a canvas for vivid images of hope, judgment and politicized emotion, written with language and metaphor that invite readers to look deeper and find their own meaning.</p>
+        <p>A journey through the human condition, and an invitation to reflection and personal growth.</p>
+        <a class="btn" href="https://a.co/d/0bHW8kjv" target="_blank" rel="noopener">Buy on Amazon</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="poems">
+    <div class="wrap">
+      <p class="eyebrow">From the collections</p>
+      <h2>A Few Lines</h2>
+      <blockquote><span class="placeholder">[Placeholder: add 2 or 3 short poems or excerpts you're happy to share]</span></blockquote>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="portrait">[Author photo]</div>
+      <p class="eyebrow">About the Author</p>
+      <h2>Christopher Aaron Moore</h2>
+      <p>Christopher Aaron Moore is a poet whose work moves between shadow and light, from the haunting and the wrathful to the quiet hope of faith. The collections <em>The Raven and the Dove</em> and <em>The Raven and the Dove 2</em> look at humanity and the modern world the way one might study a painting, leaving room for each reader's own interpretation.</p>
+      <p><span class="placeholder">[Placeholder: where you live, what drew you to poetry, influences, anything personal]</span></p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Say Hello</h2>
+    <p><span class="placeholder" style="color:#9a9a9a;border-color:#6b6b6b">[Placeholder: email address and social links]</span></p>
+    <small>© 2026 Christopher Aaron Moore</small>
+  </footer>
+</body>
+</html>
