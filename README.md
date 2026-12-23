@@ -13,7 +13,7 @@ The author website for **The Raven and the Dove** poetry series by Christopher A
 
 ## About this site
 
-This is a single static page: plain HTML and CSS, with no build step and no JavaScript. It is hosted free on GitHub Pages.
+This is a single static page: plain HTML and CSS, with no build step. A small inline script draws the drifting-feather backdrop. It is hosted free on GitHub Pages.
 
 ```
 index.html      the whole site (markup and inline styles)

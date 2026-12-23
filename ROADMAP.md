@@ -6,6 +6,8 @@
 - [x] Draft the page copy from both book blurbs
 - [x] Build the single-page site with a hero, both books, sample poems, about and contact sections
 - [x] Make it work on phones
+- [x] Add a drifting-feather animated backdrop that respects reduced motion
+- [x] Link "Author" to the cyber-profile site
 
 ## Now: fill in and polish
 

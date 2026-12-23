@@ -67,6 +67,7 @@
     .about .wrap { max-width: 44rem; text-align: center; }
     .portrait { width: 14rem; height: 14rem; border-radius: 50%; margin: 0 auto 2rem; object-fit: cover; background: var(--ink); box-shadow: 0 0 0 6px var(--dove), 0 0 0 7px var(--ash), 0 20px 40px rgba(0,0,0,.3); }
 
+    #feathers { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; mix-blend-mode: difference; opacity: .4; }
     footer { background: var(--ink); color: var(--mist); text-align: center; padding: 4rem 1.5rem; }
     footer h2 { color: var(--dove); }
     footer small { display: block; margin-top: 3rem; color: var(--ash); font-size: .85rem; }
@@ -84,9 +85,11 @@
   <nav>
     <a href="#book-1">Book I</a>
     <a href="#book-2">Book II</a>
-    <a href="#about">Author</a>
+    <a href="#about">About</a>
     <a href="#contact">Contact</a>
+    <a href="https://ethicsyber.github.io/cyber-profile/">Author</a>
   </nav>
+  <canvas id="feathers" aria-hidden="true"></canvas>
 
   <header class="hero">
     <p class="the">The</p>
@@ -148,7 +151,74 @@
     <p class="eyebrow">Contact</p>
     <h2>Say Hello</h2>
     <p><span class="placeholder" style="color:#9a9a9a;border-color:#6b6b6b">[Placeholder: email address and social links]</span></p>
+    <p><a class="btn" href="https://ethicsyber.github.io/cyber-profile/" style="color:var(--dove)">Author</a></p>
     <small>© 2026 Christopher Aaron Moore</small>
   </footer>
+  <script>
+  // Drifting feathers. With mix-blend-mode: difference they show dark over
+  // light sections and light over dark ones: raven and dove at once.
+  (function () {
+    var c = document.getElementById('feathers');
+    if (!c || !c.getContext) return;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var ctx = c.getContext('2d'), W, H, dpr, feathers = [];
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = window.innerWidth; H = window.innerHeight;
+      c.width = W * dpr; c.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    function make(anywhere) {
+      return {
+        x: Math.random() * W,
+        y: anywhere ? Math.random() * H : -60,
+        size: 14 + Math.random() * 26,
+        fall: 0.15 + Math.random() * 0.35,
+        sway: 20 + Math.random() * 40,
+        phase: Math.random() * Math.PI * 2,
+        speed: 0.004 + Math.random() * 0.006,
+        tilt: (Math.random() - 0.5) * 0.8,
+        alpha: 0.25 + Math.random() * 0.45
+      };
+    }
+    function drawFeather(f, x, angle) {
+      var s = f.size;
+      ctx.save();
+      ctx.translate(x, f.y);
+      ctx.rotate(angle);
+      ctx.globalAlpha = f.alpha;
+      ctx.fillStyle = '#fff';
+      ctx.beginPath();                       // vane
+      ctx.moveTo(0, -s);
+      ctx.bezierCurveTo(s * 0.45, -s * 0.6, s * 0.4, s * 0.4, 0, s * 0.7);
+      ctx.bezierCurveTo(-s * 0.35, s * 0.4, -s * 0.4, -s * 0.6, 0, -s);
+      ctx.fill();
+      ctx.strokeStyle = '#fff';              // quill
+      ctx.lineWidth = Math.max(1, s * 0.05);
+      ctx.beginPath();
+      ctx.moveTo(0, -s * 0.9);
+      ctx.lineTo(0, s * 1.05);
+      ctx.stroke();
+      ctx.restore();
+    }
+    function frame() {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < feathers.length; i++) {
+        var f = feathers[i];
+        f.phase += f.speed;
+        f.y += f.fall;
+        var x = f.x + Math.sin(f.phase) * f.sway;
+        drawFeather(f, x, f.tilt + Math.cos(f.phase) * 0.5);
+        if (f.y > H + 60) feathers[i] = make(false);
+      }
+      if (!still) requestAnimationFrame(frame);
+    }
+    resize();
+    var count = W < 720 ? 8 : 14;
+    for (var i = 0; i < count; i++) feathers.push(make(true));
+    window.addEventListener('resize', function () { resize(); if (still) frame(); });
+    frame();
+  })();
+  </script>
 </body>
 </html>

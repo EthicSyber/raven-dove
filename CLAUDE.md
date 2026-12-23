@@ -8,7 +8,7 @@ The author website for **The Raven and the Dove** poetry series by Christopher A
 
 ## Structure
 
-- `index.html` holds the whole site: markup plus an inline `<style>` block. There's no build step, framework or JavaScript.
+- `index.html` holds the whole site: markup plus an inline `<style>` block. There's no build step or framework. The only JavaScript is a small inline script at the end of the page that draws the drifting-feather backdrop on a `<canvas>`. It stops when the visitor's system asks for reduced motion.
 - `images/` holds the book covers (`raven-and-dove-1.jpg`, `raven-and-dove-2.jpg`), web-sized at 800×1200.
 - `ROADMAP.md` lists what's done and what's next.
 - `REFERENCE.md` holds the book facts, links, copy and design tokens. Use it as the source of truth for any text on the site.
