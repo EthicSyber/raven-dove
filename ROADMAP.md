@@ -6,12 +6,12 @@
 - [x] Draft the page copy from both book blurbs
 - [x] Build the single-page site with a hero, both books, sample poems, about and contact sections
 - [x] Make it work on phones
+- [x] Add poem excerpts: Hate, Etched Into Memory (Book I); A Gift From God, More than a... (PREACHING DREAM) (Book II)
 - [x] Add a drifting-feather animated backdrop that respects reduced motion
 - [x] Link "Author" to the cyber-profile site
 
 ## Now: fill in and polish
 
-- [ ] Add 2 or 3 sample poems or excerpts
 - [x] Add an author portrait (`images/author.png`, the author's own ASCII-art self-portrait)
 - [ ] Finish the bio: background, what drew the author to poetry, influences
 - [ ] Add contact info: a public email or contact form, plus social links

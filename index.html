@@ -62,6 +62,11 @@
 
     .poems { background: var(--mist); text-align: center; }
     blockquote { font-style: italic; font-size: 1.5rem; max-width: 36rem; margin: 2rem auto; }
+    .poem-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2rem; margin-top: 3rem; text-align: left; }
+    .poem { margin: 0; padding: 2.5rem 2rem; background: var(--dove); box-shadow: 0 15px 35px rgba(0,0,0,.08); }
+    .poem h3 { font-family: var(--display); font-weight: 400; font-size: 1.4rem; margin: 0 0 1.25rem; }
+    .poem blockquote { white-space: pre-line; font-size: 1.2rem; line-height: 1.7; margin: 0; max-width: none; }
+    .poem-note { font-size: .95rem; color: var(--ash); margin: 1.25rem 0 0; }
     .placeholder { display: inline-block; border: 1px dashed var(--ash); padding: .75rem 1rem; color: var(--ash); font-style: normal; font-size: 1rem; }
 
     .about .wrap { max-width: 44rem; text-align: center; }
@@ -133,7 +138,67 @@
     <div class="wrap">
       <p class="eyebrow">From the collections</p>
       <h2>A Few Lines</h2>
-      <blockquote><span class="placeholder">[Placeholder: add 2 or 3 short poems or excerpts you're happy to share]</span></blockquote>
+      <div class="poem-grid">
+        <figure class="poem">
+          <p class="eyebrow">From Book I</p>
+          <h3>Hate</h3>
+          <blockquote>Hate gives a false sense of power.
+And with it a corrosion of anger to devour.
+Depression looms inside this dark fantasy,
+When left broken and torn by unyielding misery.
+
+Death will influence one into its attractive suicide.
+And in life it will be the endless battle to fight.
+A careless word spoken in this moment,
+Could be as simple as flipping a switch.</blockquote>
+          <p class="poem-note">An excerpt. Read the full poem in the book.</p>
+        </figure>
+        <figure class="poem">
+          <p class="eyebrow">From Book I</p>
+          <h3>Etched Into Memory</h3>
+          <blockquote>Are the stones we walk on etched into memory?
+Buried beneath the sands of time.
+A divine goal that was lost in sanity,
+While it's breaking, aching,
+And dying inside.
+Let this be known for each step taken.
+One goal toward the next must not be forsaken.
+Are some lies kept till death?
+Would words describe the next stone?
+The next step!</blockquote>
+
+        </figure>
+        <figure class="poem">
+          <p class="eyebrow">From Book II</p>
+          <h3>A Gift From God</h3>
+          <blockquote>A gift from our Father is brought to us,
+the tender mercy that endures forever,
+a present he brings to cleanse us,
+the blood he purchased us with for his glory!
+A gift from God, the Holy Rabbi.
+A gift from God, the King of kings.
+A gift from God, the blessed Savior.
+A gift from God for eternity!
+A gift from our Father is brought to us,
+the spirit of wisdom from Adonai,
+knowledge brought forth from his mouth.
+The fear of the Lord is in the beginning.</blockquote>
+          <p class="poem-note">An excerpt. Read the full poem in the book.</p>
+        </figure>
+        <figure class="poem">
+          <p class="eyebrow">From Book II</p>
+          <h3>More than a... (PREACHING DREAM)</h3>
+          <blockquote>I remember waking up inside an unknown room.
+I walked out to see the faces of those who were terrified.
+I saw creatures like monsters in another view, ripping off flesh.
+I soon passed by to leave this house that was filled with dread.
+I left to a cement walkway down to another house.
+I opened a door to see a person I know clutching the Bible now.
+I heard his whispers, chanting, "I don't think what they say is so;
+I am not written in that book they told me they know."</blockquote>
+          <p class="poem-note">An excerpt. Read the full poem in the book.</p>
+        </figure>
+      </div>
     </div>
   </section>
 
