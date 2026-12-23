@@ -7,6 +7,7 @@ The source of truth for facts and copy on the site. Update this file first, then
 - **Name on the books:** Christopher Aaron Moore
 - **Genre:** Poetry
 - **What drew the author to poetry (author's own words):** music, the views I held, faith, the nightmares I endured, depression, and the longing for relationship.
+- **Dreams:** many of the poems draw on the author's dreams. "More than a... (PREACHING DREAM)" in Book II is one of them.
 
 ## Books
 
