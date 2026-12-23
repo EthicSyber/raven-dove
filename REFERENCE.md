@@ -6,7 +6,7 @@ The source of truth for facts and copy on the site. Update this file first, then
 
 - **Name on the books:** Christopher Aaron Moore
 - **Genre:** Poetry
-- **Bio:** _[To be supplied by the author]_
+- **What drew the author to poetry (author's own words):** music, the views I held, faith, the nightmares I endured, depression, and the longing for relationship.
 
 ## Books
 
