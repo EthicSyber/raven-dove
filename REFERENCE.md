@@ -44,6 +44,11 @@ The source of truth for facts and copy on the site. Update this file first, then
 | Display font | Cinzel 400/600 | headings, nav, buttons (all caps, wide tracking) |
 | Body font | Cormorant Garamond 400/500, italic | paragraphs, quotes |
 
+## Contact
+
+- No email or social links on this site. Contact goes through the portfolio at https://ethicsyber.github.io/cyber-profile/, which links on to LinkedIn.
+- The top menu labels it **Author**, and the footer button labels it **Portfolio**.
+
 ## Hosting
 
 - **Repo:** EthicSyber/raven-dove (public)
